@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>cz.vitexsoftware.php-symfony-polyfill-php82</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Symfony Polyfill for PHP 8.2</name>
+  <summary>Symfony polyfill backporting PHP 8.2+ features</summary>
+  <description>
+    <p>
+      Provides forward compatibility shims for a few PHP 8.2 features
+      (SensitiveParameterValue, AllowDynamicProperties, additional cURL
+      constants) so libraries can target PHP 8.2 APIs while still running
+      on older PHP versions. A no-op on PHP 8.2 and later.
+    </p>
+  </description>
+  <icon type="stock">package-x-generic</icon>
+  <url type="homepage">https://github.com/symfony/polyfill</url>
+</component>

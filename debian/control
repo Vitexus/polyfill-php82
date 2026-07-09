@@ -1,0 +1,29 @@
+Source: php-symfony-polyfill-php82
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ pkg-php-tools,
+ php-cli,
+ jq,
+ phpab,
+ appstream,
+Standards-Version: 4.7.0
+Homepage: https://github.com/symfony/polyfill
+Rules-Requires-Root: no
+Vcs-Git: https://github.com/Vitexus/polyfill-php82.git
+Vcs-Browser: https://github.com/Vitexus/polyfill-php82
+
+Package: php-symfony-polyfill-php82
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ php-common,
+ composer,
+Description: Symfony polyfill backporting PHP 8.2+ features
+ Provides forward compatibility shims for a few PHP 8.2 features
+ (e.g. SensitiveParameterValue, AllowDynamicProperties, additional cURL
+ constants) so libraries can target PHP 8.2 APIs while still running
+ on older PHP. No-op on PHP >= 8.2.
